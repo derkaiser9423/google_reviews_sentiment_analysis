@@ -2,10 +2,10 @@
 API USAGE SUMMARY
 =================
 Start Date: 2025-11-16
-Days Elapsed: 400 / 90
-Total Cost: $6.80 / $450.00
-Remaining Budget: $443.20
-Days Remaining: -310
+Days Elapsed: 401 / 90
+Total Cost: $6.82 / $450.00
+Remaining Budget: $443.18
+Days Remaining: -311
 
 Average Daily Cost: $0.02
 Projected Total Cost: $1.53
